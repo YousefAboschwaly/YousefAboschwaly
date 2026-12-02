@@ -1,21 +1,127 @@
-<h1 align="center">Hi 👋, I'm Yousef Mohamed Aboschwaly</h1>
-<h3 align="center">Front-End Engineer specializing in React, Next.js & TypeScript | Building scalable, high-performance web applications</h3>
-💫 About Me:<br><br>
-🔭 I’m currently working on<br>Building and refining production-grade front-end applications using React.js, Next.js, and TypeScript, with a strong emphasis on performance optimization, scalability, and maintainable architecture.<br><br>👯 I’m looking to collaborate on<br>High-impact, real-world products built with modern front-end frameworks (React, Next.js, Vue.js), particularly dashboards, e-commerce platforms, and SaaS solutions that prioritize user experience and business value.<br><br>🤝 I’m looking for help with<br>Advancing my expertise in scalable front-end architecture, complex state management, and performance optimization techniques used in large-scale applications.<br><br>🌱 I’m currently learning<br>Advanced Next.js concepts (App Router, SSR, Server Components), performance and rendering optimization, interactive web experiences with GSAP and Three.js, and Vue.js (Vue 3 & Composition API) to broaden my framework expertise.<br><br>💬 Ask me about<br>Designing scalable React architectures, Next.js best practices, TypeScript-driven development, state management strategies, responsive UI systems, and cross-framework front-end principles.<br><br>⚡ Fun fact<br>I actively turn new technologies into real, production-ready projects—because the fastest way to grow is by building and shipping 🚀.
+<!-- ============================  HEADER  ============================ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Yousef%20Aboschwaly&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Front-End%20Engineer%20%E2%80%A2%20Founder%20of%20Ebtikar%20Tech&descSize=18&descAlignY=58" alt="Yousef Aboschwaly" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/YousefAboschwaly">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=06B6D4&center=true&vCenter=true&width=620&lines=React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Building+scalable%2C+high-performance+web+apps;Dashboards+%E2%80%A2+E-commerce+%E2%80%A2+Business+Systems;Turning+ideas+into+shipped+products+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/17zACApEZD/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/yousef-aboschwaly-936a87237/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yousefalschwaly@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/yousef-aboschwaly-936a87237/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yousefalschwaly@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://ebitkartech.com/"><img src="https://img.shields.io/badge/Ebtikar%20Tech-0F172A?style=for-the-badge&logo=googlechrome&logoColor=06B6D4" alt="Ebtikar Tech" /></a>
+  <a href="https://www.facebook.com/share/17zACApEZD/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <img src="https://komarev.com/ghpvc/?username=YousefAboschwaly&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=YousefAboschwaly&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=YousefAboschwaly&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YousefAboschwaly&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+---
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=YousefAboschwaly&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 👨‍💻 About Me
 
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I'm a **Front-End Engineer** who builds fast, scalable and maintainable web applications with **React, Next.js and TypeScript** — and the **founder of [Ebtikar Tech](https://ebitkartech.com/)**, a software studio delivering business management systems, e-commerce stores, landing pages and custom platforms for real clients.
+
+I care about the whole product, not just the UI: clean architecture, performance, accessibility, and the business value behind every screen. When a project needs it, I go full-stack with **Node.js, PHP/MySQL, Supabase and Appwrite**.
+
+```ts
+const yousef = {
+  role:        "Front-End Engineer",
+  company:     "Founder @ Ebtikar Tech",
+  focus:       ["React", "Next.js", "TypeScript", "Performance", "Scalable UI architecture"],
+  builds:      ["Dashboards", "E-commerce", "SaaS", "Business management systems", "Interactive landing pages"],
+  learning:    ["Next.js App Router & Server Components", "Advanced rendering optimization", "GSAP & Three.js", "Vue 3"],
+  workflow:    "AI-assisted development (Claude Code) — ship faster, review harder",
+  languages:   ["Arabic (native)", "English"],
+  motto:       "The fastest way to grow is to build and ship.",
+};
+```
+
+---
+
+## 🧰 What I Do
+
+| | |
+|---|---|
+| 🖥️ **Web Applications** | Production-grade SPAs & SSR apps with React and Next.js, typed end-to-end with TypeScript |
+| 📊 **Dashboards & Business Systems** | Admin panels, inventory/POS-style systems, role-based access, data-heavy UIs |
+| 🛒 **E-commerce** | Storefronts, carts, checkout flows, product management and order tracking |
+| ✨ **Interactive Experiences** | High-converting landing pages with GSAP animations and Three.js 3D scenes |
+| ⚙️ **Full-Stack Delivery** | REST APIs with Node.js / PHP, databases (MySQL, SQLite), BaaS (Supabase, Appwrite) |
+| 🚀 **Performance & Quality** | Code splitting, caching with React Query, Core Web Vitals, reusable component systems |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,php,py,c,cpp&perline=10" alt="Languages" />
+</p>
+
+**Front-End**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,tailwind,sass,bootstrap,materialui,styledcomponents,threejs&perline=10" alt="Front-End" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="React Query" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Chakra_UI-319795?style=flat-square&logo=chakraui&logoColor=white" alt="Chakra UI" />
+</p>
+
+**Back-End & Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,mysql,sqlite,supabase,appwrite&perline=10" alt="Back-End" />
+  <img src="https://img.shields.io/badge/Strapi-4945FF?style=flat-square&logo=strapi&logoColor=white" alt="Strapi" />
+</p>
+
+**Tools, Deployment & Hardware**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,npm,vercel,netlify,arduino&perline=10" alt="Tools" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| 🗂️ **[Storage Management](https://github.com/YousefAboschwaly/Storage-Management)** | Full-stack file storage & sharing platform — upload, organize and share files securely | Next.js · TypeScript · Appwrite |
+| 🏨 **[The Wild Oasis](https://github.com/YousefAboschwaly/The-wild-oasis)** | Hotel management system for staff: bookings, cabins, check-in/out, analytics dashboard | React · React Query · Supabase |
+| 🌲 **[The Wild Oasis — Website](https://github.com/YousefAboschwaly/Tehe-wild-oasis-website)** | Customer-facing cabin booking website with a responsive, interactive design | Next.js · React |
+| 🛒 **[E-commerce V2](https://github.com/YousefAboschwaly/ecommerce-V2)** | Modern e-commerce storefront with product catalog, cart and checkout | TypeScript |
+| 💻 **[MacBook GSAP Landing](https://github.com/YousefAboschwaly/Mackbook-gsap-app)** | Apple-style product landing page with scroll-driven GSAP animations | React · GSAP |
+| 🍕 **[Fast React Pizza](https://github.com/YousefAboschwaly/fast-react-pizza)** | Fast, responsive restaurant ordering app | React · Redux · Tailwind CSS |
+| 👁️ **SeeForMe** *(team project, contributor)* | AI mobile assistant for visually impaired users — on-device object detection with Arabic voice & vibration alerts | Mobile · AI / Computer Vision |
+
+---
+
+## 📈 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YousefAboschwaly&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousefAboschwaly&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YousefAboschwaly&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YousefAboschwaly&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution graph" width="100%" />
+</p>
+
+---
+
+## 🤝 Let's Work Together
+
+I'm open to **freelance projects, full-time Front-End roles (remote or on-site), and collaborations** on dashboards, e-commerce platforms and SaaS products.
+Have an idea or a business that needs a system? **[Reach out](mailto:yousefalschwaly@gmail.com)** or visit **[Ebtikar Tech](https://ebitkartech.com/)**.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=110&section=footer" alt="footer" />
+</p>
