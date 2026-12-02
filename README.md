@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/YousefAboschwaly"><img src="./hero.svg" alt="whoami: Yousef Aboschwaly, Full-Stack Engineer · Founder of Ebtikar Tech" width="900" /></a>
+<a href="https://github.com/YousefAboschwaly"><img src="./hero.svg" alt="whoami: Yousef Aboschwaly, Full-Stack Engineer · Founder of Ebtikar Tech" width="100%" /></a>
 
 <a href="https://github.com/YousefAboschwaly"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=I+build+web+%26+mobile+products%2C+end+to+end.;Founder+of+Ebtikar+Tech+%E2%80%94+systems%2C+stores+%26+apps+for+real+businesses.;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB+%C2%B7+React+Native;5%2C800%2B+contributions+on+GitHub+since+2022." alt="Typing SVG" /></a>
 
@@ -11,7 +11,24 @@
 
 </div>
 
-Full-stack engineer from Egypt with a front-end core. I build web apps, business management systems, e-commerce stores and mobile apps from the database to the last pixel, with **React, Next.js and TypeScript** on the front and **Node.js, Express and MongoDB** (or PHP/MySQL and PostgreSQL) on the back. I founded **[Ebtikar Tech](https://ebitkartech.com/)**, a software studio that builds systems for shops, restaurants, clinics and companies. I care about clean architecture, performance and the business behind every screen. Open to remote or on-site roles and freelance work.
+Full-stack engineer from Egypt with a front-end core and a B.Sc. in Computer & Control Systems Engineering. I build web apps, business management systems, e-commerce stores and mobile apps from the database to the last pixel, with **React, Next.js and TypeScript** on the front and **Node.js, Express and MongoDB** (or PHP/MySQL and PostgreSQL) on the back. I founded **[Ebtikar Tech](https://ebitkartech.com/)**, a software studio that builds systems for shops, restaurants, clinics and companies. I care about clean architecture, performance and the business behind every screen. Open to remote or on-site roles and freelance work.
+
+```console
+yousef@dev:~$ cat about.md
+
+  ▸ Name        Yousef Aboschwaly
+  ▸ Role        Full-Stack Engineer — front-end core, full-stack reach
+  ▸ Education   B.Sc. Computer & Control Systems Engineering
+  ▸ Location    Egypt — open to remote or on-site roles
+  ▸ Company     Founder of Ebtikar Tech — https://ebitkartech.com
+  ▸ Front-End   React · Next.js · TypeScript · Redux · React Query · Tailwind CSS · GSAP
+  ▸ Back-End    Node.js · Express · MongoDB · PHP · MySQL · PostgreSQL · REST APIs · JWT
+  ▸ Mobile      React Native · Expo
+  ▸ Builds      Business management systems · E-commerce · Dashboards · Landing pages
+  ▸ Workflow    Git & GitHub · Docker · AWS · AI-assisted development (Claude Code)
+  ▸ Languages   Arabic (native) · English
+  ▸ Contact     yousefalschwaly@gmail.com · linkedin.com/in/yousef-aboschwaly-936a87237
+```
 
 <div align="center">
 
