@@ -32,7 +32,7 @@
     <text x="32" y="126" class="in d2" font-size="24" font-weight="800" fill="#F0F6FC">Yousef Aboschwaly</text>
 
     <g class="in d3"><text x="32" y="160" class="k">role</text><text x="130" y="160" class="s">"Full-Stack Engineer, front-end core with full-stack reach"</text></g>
-    <g class="in d4"><text x="32" y="189" class="k">edu</text><text x="130" y="189" class="s">"B.Sc. Computer &amp; Control Systems Engineering"</text></g>
+    <g class="in d4"><text x="32" y="189" class="k">edu</text><text x="130" y="189" class="s">"B.Sc. Computer &amp; Control Systems Engineering, Excellent with Honors"</text></g>
     <g class="in d5"><text x="32" y="218" class="k">location</text><text x="130" y="218" class="s">"Egypt"</text></g>
     <g class="in d6"><text x="32" y="247" class="k">stack</text><text x="130" y="247" class="o">React · Next.js · TypeScript · Node.js · Express · MongoDB · React Native</text></g>
     <g class="in d7"><text x="32" y="276" class="k">builds</text><text x="130" y="276" class="p">5+ client products · 5,800+ GitHub contributions</text></g>

@@ -11,14 +11,14 @@
 
 </div>
 
-Full-stack engineer from Egypt with a front-end core and a B.Sc. in Computer & Control Systems Engineering. I build web apps, business management systems, e-commerce stores and mobile apps from the database to the last pixel, with **React, Next.js and TypeScript** on the front and **Node.js, Express and MongoDB** (or PHP/MySQL and PostgreSQL) on the back. I founded **[Ebtikar Tech](https://ebitkartech.com/)**, a software studio that builds systems for shops, restaurants, clinics and companies. I care about clean architecture, performance and the business behind every screen. Open to remote or on-site roles and freelance work.
+Full-stack engineer from Egypt with a front-end core and a B.Sc. in Computer & Control Systems Engineering (Excellent with Honors). I build web apps, business management systems, e-commerce stores and mobile apps from the database to the last pixel, with **React, Next.js and TypeScript** on the front and **Node.js, Express and MongoDB** (or PHP/MySQL and PostgreSQL) on the back. I founded **[Ebtikar Tech](https://ebitkartech.com/)**, a software studio that builds systems for shops, restaurants, clinics and companies. I care about clean architecture, performance and the business behind every screen. Open to remote or on-site roles and freelance work.
 
 ```console
 yousef@dev:~$ cat about.md
 
   ▸ Name        Yousef Aboschwaly
   ▸ Role        Full-Stack Engineer — front-end core, full-stack reach
-  ▸ Education   B.Sc. Computer & Control Systems Engineering
+  ▸ Education   B.Sc. Computer & Control Systems Engineering — Excellent with Honors
   ▸ Location    Egypt — open to remote or on-site roles
   ▸ Company     Founder of Ebtikar Tech — https://ebitkartech.com
   ▸ Front-End   React · Next.js · TypeScript · Redux · React Query · Tailwind CSS · GSAP
