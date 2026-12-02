@@ -103,8 +103,8 @@ const yousef = {
 ## 📈 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YousefAboschwaly&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousefAboschwaly&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+  <img src="./profile/stats.svg" alt="GitHub stats" height="180" />
+  <img src="./profile/top-langs.svg" alt="Top languages" height="180" />
 </p>
 
 <p align="center">
@@ -112,7 +112,7 @@ const yousef = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YousefAboschwaly&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" alt="Contribution graph" width="100%" />
+  <img src="./profile/snake.svg" alt="Contribution snake" width="100%" />
 </p>
 
 ---
