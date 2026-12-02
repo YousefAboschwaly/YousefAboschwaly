@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/YousefAboschwaly"><img src="./hero.svg" alt="whoami: Yousef Aboschwaly, Full-Stack Engineer · Founder of Ebtikar Tech" width="100%" /></a>
+<a href="https://github.com/YousefAboschwaly"><img src="./whoami.svg" alt="whoami: Yousef Aboschwaly, Software Engineer · Founder of Ebtikar Tech" width="100%" /></a>
 
 <a href="https://github.com/YousefAboschwaly"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=I+build+web+%26+mobile+products%2C+end+to+end.;Founder+of+Ebtikar+Tech+%E2%80%94+systems%2C+stores+%26+apps+for+real+businesses.;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB+%C2%B7+React+Native;5%2C800%2B+contributions+on+GitHub+since+2022." alt="Typing SVG" /></a>
 
@@ -11,13 +11,13 @@
 
 </div>
 
-Full-stack engineer from Egypt with a front-end core and a B.Sc. in Computer & Control Systems Engineering (Excellent with Honors). I build web apps, business management systems, e-commerce stores and mobile apps from the database to the last pixel, with **React, Next.js and TypeScript** on the front and **Node.js, Express and MongoDB** (or PHP/MySQL and PostgreSQL) on the back. I founded **[Ebtikar Tech](https://ebitkartech.com/)**, a software studio that builds systems for shops, restaurants, clinics and companies. I care about clean architecture, performance and the business behind every screen. Open to remote or on-site roles and freelance work.
+Software engineer from Egypt, full-stack with a front-end core, holding a B.Sc. in Computer & Control Systems Engineering (Excellent with Honors). I build web apps, business management systems, e-commerce stores and mobile apps from the database to the last pixel, with **React, Next.js and TypeScript** on the front and **Node.js, Express and MongoDB** (or PHP/MySQL and PostgreSQL) on the back. I founded **[Ebtikar Tech](https://ebitkartech.com/)**, a software studio that builds systems for shops, restaurants, clinics and companies. I care about clean architecture, performance and the business behind every screen. Open to remote or on-site roles and freelance work.
 
 ```console
 yousef@dev:~$ cat about.md
 
   ▸ Name        Yousef Aboschwaly
-  ▸ Role        Full-Stack Engineer — front-end core, full-stack reach
+  ▸ Role        Software Engineer — full-stack, front-end core
   ▸ Education   B.Sc. Computer & Control Systems Engineering — Excellent with Honors
   ▸ Location    Egypt — open to remote or on-site roles
   ▸ Company     Founder of Ebtikar Tech — https://ebitkartech.com
@@ -44,11 +44,24 @@ yousef@dev:~$ cat about.md
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,go,php,py,html,css,react,nextjs,vue,redux,tailwind,sass,materialui,threejs,nodejs,express,mongodb,postgres,mysql,supabase,appwrite,docker,aws,githubactions,vercel,netlify,git,github,vscode&perline=10" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,go,php,py,c,cpp,html,css,react,nextjs,vue,redux,tailwind,sass,materialui,styledcomponents,bootstrap,threejs,nodejs,express,mongodb,postgres,mysql,supabase,appwrite,docker,aws,githubactions,vercel,netlify,git,github,vscode,vite,npm,pnpm,arduino&perline=13" alt="Tech stack" />
+
+<br />
+
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+<img src="https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="React Query" />
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
+<img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+<img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi" />
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 
 </div>
 
-**Also:** React Native & Expo · REST APIs · JWT auth · Mongoose · React Query · Redux Toolkit · React Hook Form · GSAP · PostGIS · Strapi · Playwright · Claude Code (AI-assisted development) · C/C++ · Arduino
+**Also:** REST APIs · PostGIS · Redux Toolkit · Playwright · AI-assisted development
 
 ---
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="whoami: Yousef Aboschwaly, Full-Stack Engineer, Founder of Ebtikar Tech">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="whoami: Yousef Aboschwaly, Software Engineer, Founder of Ebtikar Tech">
   <defs>
     <clipPath id="win"><rect x="1" y="1" width="998" height="438" rx="16"/></clipPath>
     <style>
@@ -31,7 +31,7 @@
     <text x="32" y="92" class="cmd in d1"><tspan fill="#3FB950" font-size="22">➜</tspan><tspan fill="#79C0FF"> ~</tspan> whoami</text>
     <text x="32" y="126" class="in d2" font-size="24" font-weight="800" fill="#F0F6FC">Yousef Aboschwaly</text>
 
-    <g class="in d3"><text x="32" y="160" class="k">role</text><text x="130" y="160" class="s">"Full-Stack Engineer, front-end core with full-stack reach"</text></g>
+    <g class="in d3"><text x="32" y="160" class="k">role</text><text x="130" y="160" class="s">"Software Engineer, full-stack with a front-end core"</text></g>
     <g class="in d4"><text x="32" y="189" class="k">edu</text><text x="130" y="189" class="s">"B.Sc. Computer &amp; Control Systems Engineering, Excellent with Honors"</text></g>
     <g class="in d5"><text x="32" y="218" class="k">location</text><text x="130" y="218" class="s">"Egypt"</text></g>
     <g class="in d6"><text x="32" y="247" class="k">stack</text><text x="130" y="247" class="o">React · Next.js · TypeScript · Node.js · Express · MongoDB · React Native</text></g>
@@ -40,7 +40,7 @@
 
     <text x="32" y="355" class="cmd in d9"><tspan fill="#3FB950" font-size="22">➜</tspan><tspan fill="#79C0FF"> ~</tspan> cat status.txt</text>
     <g class="in d10">
-      <text x="32" y="387" font-size="18"><tspan fill="#3FB950">●</tspan><tspan fill="#E6EDF3"> open to full-stack &amp; front-end roles · remote or on-site · freelance</tspan></text>
+      <text x="32" y="387" font-size="18"><tspan fill="#3FB950">●</tspan><tspan fill="#E6EDF3"> open to software engineering roles · remote or on-site · freelance</tspan></text>
       <rect class="cursor" x="32" y="402" width="11" height="20" fill="#79C0FF"/>
     </g>
   </g>
