@@ -5,7 +5,7 @@
 <a href="https://github.com/YousefAboschwaly"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=I+build+web+%26+mobile+products%2C+end+to+end.;Founder+of+Ebtikar+Tech+%E2%80%94+systems%2C+stores+%26+apps+for+real+businesses.;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB+%C2%B7+React+Native;5%2C800%2B+contributions+on+GitHub+since+2022." alt="Typing SVG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yousef--aboschwaly-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yousef-aboschwaly-936a87237/)
-[![Email](https://img.shields.io/badge/Email-yousefalschwaly%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yousefshwaly@gmail.com)
+[![Email](https://img.shields.io/badge/Email-yousefshwaly%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yousefshwaly@gmail.com)
 [![Ebtikar Tech](https://img.shields.io/badge/Ebtikar_Tech-ebitkartech.com-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ebitkartech.com/)
 [![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/17zACApEZD/)
 
@@ -27,7 +27,7 @@ yousef@dev:~$ cat about.md
   ▸ Builds      Business management systems · E-commerce · Dashboards · Landing pages
   ▸ Workflow    Git & GitHub · Docker · AWS · AI-assisted development (Claude Code)
   ▸ Languages   Arabic (native) · English
-  ▸ Contact     yousefalschwaly@gmail.com · linkedin.com/in/yousef-aboschwaly-936a87237
+  ▸ Contact     yousefshwaly@gmail.com · linkedin.com/in/yousef-aboschwaly-936a87237
 ```
 
 <div align="center">
@@ -106,6 +106,6 @@ yousef@dev:~$ cat about.md
   <img src="./profile/snake-dark.svg" alt="Contribution snake" width="100%" />
 </picture>
 
-<sub>Reach me at <a href="mailto:yousefalschwaly@gmail.com">yousefalschwaly@gmail.com</a> · <a href="https://www.linkedin.com/in/yousef-aboschwaly-936a87237/">LinkedIn</a> · <a href="https://ebitkartech.com/">ebitkartech.com</a></sub>
+<sub>Reach me at <a href="mailto:yousefshwaly@gmail.com">yousefshwaly@gmail.com</a> · <a href="https://www.linkedin.com/in/yousef-aboschwaly-936a87237/">LinkedIn</a> · <a href="https://ebitkartech.com/">ebitkartech.com</a></sub>
 
 </div>
